@@ -1,6 +1,5 @@
 
-<h1 align="center">Hi there! 👋 I'm Noureldin Farag</h1>
-<p align="center">A passionate software engineer focused on crafting efficient and user-friendly systems.</p>
+<h1 align="center">Hi there! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35px"> I'm Noureldin Farag</h1><p align="center">A passionate software engineer focused on crafting efficient and user-friendly systems.</p>
 
 <p align="center">
   <img src="https://octodex.github.com/images/baracktocat.jpg" width="250px"/>
@@ -15,15 +14,16 @@
 
 
 ## 👨‍💻 About Me  
-- 🔭 Currently working as a **Software Engineer** and **Fullstack Developer**.  
+- 🔭 Currently working as a **Software Engineer**. 
 - 🌱 Exploring **security** and **fintech** domains with tools like **Kafka** and **RabbitMQ**.  
 - 📚 Enthusiastic about **open-source** and **continuous learning**.  
 - 🛠️ Skilled in:  
   - Backend Development: `Node.js`, `Express.js`, `NestJS`, `PHP`, `Laravel`.  
   - Frontend Development: `React.js`, `Figma`.  
   - Databases: `MongoDB`, `PostgreSQL`, `MySQL`, `Firebase`.  
-  - DevOps: `Docker`, `Linux`, `Bash`, `Git`.  
   - Programming Languages: `JavaScript`, `TypeScript`, `Java`, `Python`, `Swift`.  
+  - DevOps: `Docker`, `Linux`, `Bash`, `Git`.
+  - ERP Development: `Odoo`.
   - Other: `Blender`, `Go`.  
 
 <p align="center">
