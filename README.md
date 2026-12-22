@@ -1,34 +1,23 @@
-
-<h1 align="center">Hi there! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35px"> I'm Noureldin Farag</h1><p align="center">A passionate software engineer focused on crafting efficient and user-friendly systems.</p>
-
 <p align="center">
-  <img src="https://octodex.github.com/images/baracktocat.jpg" width="250px"/>
-</p>
-<p align="center">
-  <a href="https://www.linkedin.com/in/noureldin-farag-112653217/"><img src="https://www.svgrepo.com/show/354000/linkedin-icon.svg" width="40px" alt="LinkedIn"/></a>
-  &nbsp;&nbsp;
-  <a href="mailto:noureldinfarag4@gmail.com"><img src="https://www.svgrepo.com/show/353812/google-gmail.svg" width="40px" alt="Gmail"/></a>
-  &nbsp;&nbsp;
-  <a href="ꈤꂦꀎꋪꍟ꒒ꀸꀤꈤ#2022"><img src="https://www.svgrepo.com/show/353655/discord-icon.svg" width="40px" alt="Discord"/></a>
+  <img src="./assets/hero.svg" width="100%" alt="Noureldin Farag - Software Engineer. Pixel art of an orange and white cat in a shirt and black tie."/>
 </p>
 
-
-## 👨‍💻 About Me  
-- 🔭 Currently working as a **Software Engineer**. 
-- 🌱 Exploring **security** and **fintech** domains with tools like **Kafka** and **RabbitMQ**.  
-- 📚 Enthusiastic about **open-source** and **continuous learning**.  
-- 🛠️ Skilled in:  
-  - Backend Development: `Node.js`, `Express.js`, `NestJS`, `PHP`, `Laravel`.  
-  - Frontend Development: `React.js`, `Figma`.  
-  - Databases: `MongoDB`, `PostgreSQL`, `MySQL`, `Firebase`.  
-  - Programming Languages: `JavaScript`, `TypeScript`, `Java`, `Python`, `Swift`.  
-  - DevOps: `Docker`, `Linux`, `Bash`, `Git`.
-  - ERP Development: `Odoo`.
-  - Other: `Blender`, `Go`.  
-
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Noureldin2303&label=Profile%20views&color=6611e9&style=flat" alt="Profile Views"/>
+  <img src="./assets/about.svg" width="100%" alt="About: Software Engineer exploring security and fintech with Kafka and RabbitMQ; builds with Odoo, Node.js, NestJS and Laravel; open source and continuous learning."/>
 </p>
 
-<h4 align="left">Feel free to reach out to discuss opportunities, collaborations, or just to say hi! 🚀  </h4>
+<p align="center">
+  <img src="./assets/stack.svg" width="100%" alt="Stack: Node.js, Express, NestJS, PHP, Laravel, Odoo, JavaScript, TypeScript, Java, Python, Swift, Go, PostgreSQL, MySQL, MongoDB, Firebase, Kafka, RabbitMQ, Docker, Linux, Bash, Git, React, Figma, Blender."/>
+</p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/noureldin-farag-112653217/"><img src="https://img.shields.io/badge/LinkedIn-f58a30?style=for-the-badge" alt="LinkedIn"/></a>
+  <a href="mailto:noureldinfarag4@gmail.com"><img src="https://img.shields.io/badge/Gmail-0d1117?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
+  <img src="https://img.shields.io/badge/Discord-%EA%88%A4%EA%82%A6%EA%80%8E%EA%8B%AA%EA%8D%9F%EA%92%92%EA%80%B8%EA%80%A4%EA%88%A4%232022-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: ꈤꂦꀎꋪꍟ꒒ꀸꀤꈤ#2022"/>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Noureldin2303&label=Profile%20views&color=f58a30&style=flat" alt="Profile Views"/>
+</p>
+
+<p align="center">Feel free to reach out to discuss opportunities, collaborations, or just to say hi! 🚀</p>
